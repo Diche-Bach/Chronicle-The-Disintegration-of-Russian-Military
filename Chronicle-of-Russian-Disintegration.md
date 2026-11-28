@@ -844,3 +844,7 @@ There is no way in HELL that this organization is going to "win" against Ukraine
 
 11 Nov 2026
 [A Russian Soldier Commits suicide with a grenade after sustaining injuries and realizing no medevac was coming. 05/28/2024](https://www.reddit.com/r/CombatFootage/comments/1xt7em1/a_russian_soldier_commits_suicide_with_a_grenade/)
+
+27 Nov 2026 Not sure if the two self-deletions might be older footage that is already linked or not, but to err on the thorough side ... 
+[NSFW, graphic content! Ukrainian 154th Mechanized Brigade eliminated Russian soldiers and observed one enemy soldier shooting himself. Published 27.11.2026](https://www.reddit.com/r/DroneCombat/comments/1y77guo/nsfw_graphic_content_ukrainian_154th_mechanized/)
+
