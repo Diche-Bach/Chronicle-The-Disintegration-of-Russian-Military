@@ -854,4 +854,7 @@ There is no way in HELL that this organization is going to "win" against Ukraine
 
 10 Dec 2026 [Double suicide by Russian infantrymen. After one of them was wounded, his comrade placed a grenade on his stomach and covered him with his own body. Observed by Ukrainian 22nd Separate Unmanned Systems Battalion “Kratos”, Sumy front. Published 09.12.2026](https://www.reddit.com/r/DroneCombat/comments/1ygzrhk/double_suicide_by_russian_infantrymen_after_one/)
 
+[Captured russian soldier doesn't want to be exchanged, he fears he will be sent back to the assault or shot by russia](https://www.reddit.com/r/FreedomofRussia/comments/1yguf7k/captured_russian_soldier_doesnt_want_to_be/)
+
+
 
