@@ -856,5 +856,4 @@ There is no way in HELL that this organization is going to "win" against Ukraine
 
 [Captured russian soldier doesn't want to be exchanged, he fears he will be sent back to the assault or shot by russia](https://www.reddit.com/r/FreedomofRussia/comments/1yguf7k/captured_russian_soldier_doesnt_want_to_be/)
 
-
-
+[Russian Marine commanders ordered to attack their own soldiers who decided to surrender with FPV drones - observed by the 20th AC of the Armed Forces of Ukraine. Published 12.12.2026](https://www.reddit.com/r/DroneCombat/comments/1yjfpf3/russian_marine_commanders_ordered_to_attack_their/)
