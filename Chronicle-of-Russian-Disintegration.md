@@ -858,5 +858,7 @@ There is no way in HELL that this organization is going to "win" against Ukraine
 
 [Russian Marine commanders ordered to attack their own soldiers who decided to surrender with FPV drones - observed by the 20th AC of the Armed Forces of Ukraine. Published 12.12.2026](https://www.reddit.com/r/DroneCombat/comments/1yjfpf3/russian_marine_commanders_ordered_to_attack_their/)
 
+16 Dec 2026 This video appeared on r/combatfootage today. I am pretty sure that this video is already included above from either 2024 or 2025. But in the interest of thoroughness I'm posting it again [A Russian soldier was critically injured by a Ukrainian FPV drone. The Russian soldier asks his fellow soldier to shoot him to which the Russian soldier does so without hesitation.](https://www.reddit.com/r/CombatFootage/comments/1ym243j/a_russian_soldier_was_critically_injured_by_a/)
+
 13 Dec 2026 This is an extended cut of a video already linked above on 8 Dec 2026 [(NSFW!) Ukraine's 47th Mechanized Brigade posted a longer view of a munition drop that impelled a pair of Russian infantrymen to turn rifles on themselves in the Dobropillia direction. [TG @brygada47] December 11, 2026](https://www.reddit.com/r/DroneCombat/comments/1yjs2d4/nsfw_ukraines_47th_mechanized_brigade_posted_a/)
 
