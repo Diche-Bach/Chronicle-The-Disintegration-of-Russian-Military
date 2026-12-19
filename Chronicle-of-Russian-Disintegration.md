@@ -862,3 +862,4 @@ There is no way in HELL that this organization is going to "win" against Ukraine
 
 13 Dec 2026 This is an extended cut of a video already linked above on 8 Dec 2026 [(NSFW!) Ukraine's 47th Mechanized Brigade posted a longer view of a munition drop that impelled a pair of Russian infantrymen to turn rifles on themselves in the Dobropillia direction. [TG @brygada47] December 11, 2026](https://www.reddit.com/r/DroneCombat/comments/1yjs2d4/nsfw_ukraines_47th_mechanized_brigade_posted_a/)
 
+19 Dec 2026 Something a bit different today. I became aware of a new video posted on the Mordors Madness YouTube channel [Freed From Captivity, Sent Back to the Front: The Russian POW Pipeline](https://youtu.be/_lrx-EN5Ma0) via a post on r/CollapseOfRussia [Freed From Captivity, Sent Back to the Front: The Russian POW Pipeline](https://www.reddit.com/r/CollapseOfRussia/comments/1yoelat/freed_from_captivity_sent_back_to_the_front_the/)
